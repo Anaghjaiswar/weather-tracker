@@ -1,0 +1,19 @@
+class Weather:
+    # constructor calling
+    def __init__(self, city, temperature, condition, humidity, wind_speed, last_updated):
+        self.city = city
+        self.temperature = temperature
+        self.condition = condition
+        self.humidity = humidity
+        self.wind_speed = wind_speed
+        self.last_updated = last_updated
+
+    # returns formatted weather information for display
+    def __str__(self):
+        return (
+            f"{self.city}: Temp = {self.temperature}°C, "
+            f"Condition = {self.condition}, "
+            f"Humidity = {self.humidity}%, "
+            f"Wind = {self.wind_speed} km/h, "
+            f"Last Updated = {self.last_updated}"
+        )
